@@ -51,9 +51,9 @@ function App() {
       <ParallaxScene />
 
       {/* ═══ Content Sections (above fixed layers via z-index) ═══ */}
-      <section className="relative z-30 bg-stone-950">
+      <section className="relative z-30 bg-stone-wall">
         {/* Gradient transition from parallax to content */}
-        <div className="h-40 bg-gradient-to-b from-black/0 to-stone-950" />
+        <div className="h-40 bg-gradient-to-b from-black/0 to-[#0a0a0a]" />
 
         {/* ── Welcome Section ── */}
         <div className="mx-auto max-w-4xl px-4 py-12 text-center md:px-6 md:py-20">
