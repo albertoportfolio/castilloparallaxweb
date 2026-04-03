@@ -1,0 +1,51 @@
+/* ─── Google Fonts (must precede tailwind import) ─────── */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=MedievalSharp&display=swap');
+
+@import 'tailwindcss';
+
+/* ─── Tailwind v4 Theme Extension ─────────────────────── */
+@theme {
+  --font-medieval: 'MedievalSharp', 'Cinzel', Georgia, serif;
+  --font-cinzel: 'Cinzel', Georgia, serif;
+}
+
+/* ─── Base Styles ─────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: auto; /* Lenis handles smooth scrolling */
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: #0c0a09;
+    color: #fef3c7;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1c1917;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #78350f;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #92400e;
+  }
+
+  /* Selection */
+  ::selection {
+    background: rgba(180, 83, 9, 0.35);
+    color: #fef3c7;
+  }
+}
